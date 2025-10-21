@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxTravel - Premium Travel Agency</title>
+    <link rel="stylesheet" href="home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-indicator">
+        <div class="scroll-progress"></div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>LuxTravel</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="home.html" class="nav-link">Home</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero hero--video">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="https://videos.pexels.com/video-files/8345784/8345784-uhd_2560_1440_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Your Next Adventure</h1>
+            <p class="hero-subtitle">Experience luxury travel like never before with our curated destinations and premium services</p>
+            <a href="destinations.html" class="cta-button">Explore Destinations</a>
+        </div>
+
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Santorini">
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Santorini, Greece</h3>
+                        <p>Experience the magic of white-washed buildings and stunning sunsets</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1578922746465-3a80a228f223?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bWFsZGl2ZXN8ZW58MHx8MHx8fDA%3D" alt="Maldives">
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Maldives</h3>
+                        <p>Crystal clear waters and overwater bungalows await you</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kyoto">
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Kyoto, Japan</h3>
+                        <p>Immerse yourself in ancient temples and cherry blossoms</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://media.istockphoto.com/id/2119799972/photo/spring-evening-view-of-the-eiffel-tower-in-paris.jpg?s=612x612&w=0&k=20&c=eToYv7xbRNVqLhyKfHoF2oQLb2YFd-RDxoOgt6zoTZo=" alt="Paris">
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Paris, France</h3>
+                        <p>The city of love and lights awaits your arrival</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1546484475-7f7bd55792da?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGJhbGl8ZW58MHx8MHx8fDA%3D" alt="Bali">
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Tropical paradise with rich culture and stunning landscapes</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1594115840401-22b0542479cf?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGR1YmFpJTIwdG91cmlzdCUyMHBhbGNlfGVufDB8fDB8fHww" alt="Dubai">
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Dubai, UAE</h3>
+                        <p>Modern luxury meets traditional Arabian hospitality</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2 class="section-title">Popular Packages</h2>
+            <div class="packages-grid">
+
+                <!-- Package 1 Paradise Package -->
+                <div class="package-card">
+                    <div class="package-badge">Luxury</div>
+                    <div class="package-image">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1682308999971-208126ba75ec?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFBhcmFkaXNlJTIwUGFja2FnZSUyMGx1eHVyeSUyMGlzbGFuZCUyMHJlc29ydHxlbnwwfHwwfHx8MA%3D%3D" alt="Paradise Package luxury island resort">
+                        <div class="package-overlay">
+                            <ul class="overlay-features">
+                                <li><i class="fas fa-check"></i> 7 Nights / 8 Days stay</li>
+                                <li><i class="fas fa-check"></i> 5-star resort accommodation</li>
+                                <li><i class="fas fa-check"></i> All-inclusive meals & drinks</li>
+                                <li><i class="fas fa-check"></i> Private yacht trip</li>
+                                <li><i class="fas fa-check"></i> Exclusive island tour</li>
+                                <li><i class="fas fa-check"></i> 24/7 concierge service</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="package-header">
+                        <h3>Paradise Package</h3>
+                        <div class="package-price">₹4,14,999</div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Package 2 - Adventure Seeker -->
+                <div class="package-card">
+                    <div class="package-badge">Popular</div>
+                    <div class="package-image">
+                        <img loading="lazy" src="https://media.istockphoto.com/id/934530960/photo/sunset-in-mountains.jpg?s=612x612&w=0&k=20&c=lnbvWB0WoLc9YRbS8398SK3woZaPUwevevp3SvMZvw0=" alt="Adventure Seeker mountain trek">
+                        <div class="package-overlay">
+                            <ul class="overlay-features">
+                                <li><i class="fas fa-check"></i> 5 Nights / 6 Days stay</li>
+                                <li><i class="fas fa-check"></i> Mountain trekking & camping</li>
+                                <li><i class="fas fa-check"></i> All meals included</li>
+                                <li><i class="fas fa-check"></i> Local adventure guide</li>
+                                <li><i class="fas fa-check"></i> Zip-lining & rafting activities</li>
+                                <li><i class="fas fa-check"></i> Travel insurance included</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="package-header">
+                        <h3>Adventure Seeker</h3>
+                        <div class="package-price">₹1,07,999</div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Package 3 - Romantic Getaway -->
+                <div class="package-card">
+                    <div class="package-badge">Couples</div>
+                    <div class="package-image">
+                        <img loading="lazy" src="https://media.istockphoto.com/id/875928740/photo/terrace-with-sea-view.jpg?s=612x612&w=0&k=20&c=eqQPHqFXKUKdjvfFCxzeg_Npf9JlujtQKffv0RhdwJ0=" alt="Romantic Getaway sea view suite">
+                        <div class="package-overlay">
+                            <ul class="overlay-features">
+                                <li><i class="fas fa-check"></i> 4 Nights / 5 Days stay</li>
+                                <li><i class="fas fa-check"></i> Luxury suite with sea view</li>
+                                <li><i class="fas fa-check"></i> Candlelight dinner for two</li>
+                                <li><i class="fas fa-check"></i> Couple spa session</li>
+                                <li><i class="fas fa-check"></i> Private beach access</li>
+                                <li><i class="fas fa-check"></i> Free wine & chocolates</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="package-header">
+                        <h3>Romantic Getaway</h3>
+                        <div class="package-price">₹1,82,999</div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Package 4 - Family Fun -->
+                <div class="package-card">
+                    <div class="package-badge">Family</div>
+                    <div class="package-image">
+                        <img loading="lazy" src="https://media.istockphoto.com/id/2157320945/photo/happy-family-walking-in-resort-garden.jpg?s=612x612&w=0&k=20&c=nCtnl4Y69dWSVMFr1xeOm-5wgQTUr78PirDxsKwIwyM=" alt="Family Fun resort">
+                        <div class="package-overlay">
+                            <ul class="overlay-features">
+                                <li><i class="fas fa-check"></i> 6 Nights / 7 Days stay</li>
+                                <li><i class="fas fa-check"></i> Family suite accommodation</li>
+                                <li><i class="fas fa-check"></i> Kids' play area & activities</li>
+                                <li><i class="fas fa-check"></i> Theme park passes included</li>
+                                <li><i class="fas fa-check"></i> Daily buffet meals</li>
+                                <li><i class="fas fa-check"></i> Complimentary family photo shoot</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="package-header">
+                        <h3>Family Fun</h3>
+                        <div class="package-price">₹2,40,999</div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Package 5 - Cultural Explorer -->
+                <div class="package-card">
+                    <div class="package-badge">Heritage</div>
+                    <div class="package-image">
+                        <img loading="lazy" src="https://media.istockphoto.com/id/1449522453/photo/young-woman-exploring-the-grand-palace-in-bangkok.jpg?s=612x612&w=0&k=20&c=HHvLkP53mrgRZGePTJrvSIvJOaLNMjp_2WR3GCVrDio=" alt="Cultural Explorer heritage tour">
+                        <div class="package-overlay">
+                            <ul class="overlay-features">
+                                <li><i class="fas fa-check"></i> 5 Nights / 6 Days stay</li>
+                                <li><i class="fas fa-check"></i> Heritage hotel experience</li>
+                                <li><i class="fas fa-check"></i> Guided historical tours</li>
+                                <li><i class="fas fa-check"></i> Local cooking class</li>
+                                <li><i class="fas fa-check"></i> Traditional cultural performance</li>
+                                <li><i class="fas fa-check"></i> Free souvenir kit</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="package-header">
+                        <h3>Cultural Explorer</h3>
+                        <div class="package-price">₹1,65,999</div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Package 6 - Starter Escape -->
+                <div class="package-card">
+                    <div class="package-badge">Best Value</div>
+                    <div class="package-image">
+                        <img loading="lazy" src="https://media.istockphoto.com/id/992811902/photo/zermatt-town-with-matterhorn-peak-in-mattertal-switzerland-at-dawn.jpg?s=612x612&w=0&k=20&c=FtJ_GLO8XRFCr-epgj45qz-Rin-oxqVfU8F14KHyQqw=" alt="Starter Escape city hotel">
+                        <div class="package-overlay">
+                            <ul class="overlay-features">
+                                <li><i class="fas fa-check"></i> 3 Nights / 4 Days stay</li>
+                                <li><i class="fas fa-check"></i> Standard room accommodation</li>
+                                <li><i class="fas fa-check"></i> Daily breakfast included</li>
+                                <li><i class="fas fa-check"></i> Guided city tour</li>
+                                <li><i class="fas fa-check"></i> Free airport pickup</li>
+                                <li><i class="fas fa-check"></i> Complimentary Wi-Fi</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="package-header">
+                        <h3>Starter Escape</h3>
+                        <div class="package-price">₹49,999</div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-media">
+                    <img src="https://media.istockphoto.com/id/1027397370/photo/airplane-model-closeup-defocused-person-booking-flight-tickets-online-on-laptop.jpg?s=612x612&w=0&k=20&c=i5g6EWZXY0hCjvBURbDQC7OBI3-ObTkHTgjq2mJVam8=" alt="LuxTravel team curating luxury experiences">
+                    <div class="about-badge">
+                        <span>15+ Years</span>
+                        <small>Crafting Luxury Journeys</small>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">About LuxTravel</h2>
+                    <p class="about-lead">We’re a premium travel agency dedicated to designing unforgettable, tailor‑made experiences across the globe. From secluded islands to cultural capitals, our experts curate every detail with care.</p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-crown"></i> Bespoke, luxury-first itineraries</li>
+                        <li><i class="fas fa-user-shield"></i> 24/7 concierge and on-trip assistance</li>
+                        <li><i class="fas fa-globe"></i> Global partner network and VIP access</li>
+                        <li><i class="fas fa-leaf"></i> Sustainable and responsible travel options</li>
+                    </ul>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-value">10k+</div>
+                            <div class="stat-label">Happy Travelers</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">120+</div>
+                            <div class="stat-label">Curated Destinations</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">4.9★</div>
+                            <div class="stat-label">Average Rating</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I travel a lot for my work, and comfort matters to me. This package gave me everything I needed — perfect planning, great accommodation, and a smooth journey from start to finish."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=150&q=80" alt="Rajinikanth">
+                        <div class="author-info">
+                            <h4>Rajinikanth</h4>
+                            <span>Actor</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As someone who’s always on the move, I value punctuality and good service. This package made my trip easy and enjoyable, with every detail taken care of."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Virat Kohli">
+                        <div class="author-info">
+                            <h4>Virat Kohli</h4>
+                            <span>Cricketer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I’ve experienced many travels, but this one stood out for its personal touch. The team understood my needs and made the journey truly memorable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=150&q=80" alt="Kamal Haasan">
+                        <div class="author-info">
+                            <h4>Kamal Haasan</h4>
+                            <span>Actor &amp; Filmmaker</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I love exploring new places, but I also expect quality. This package delivered exactly that — from the hotels to the activities, everything was top-class."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=150&q=80" alt="Priyanka Chopra">
+                        <div class="author-info">
+                            <h4>Priyanka Chopra</h4>
+                            <span>Actress &amp; Global Icon</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I like my travels to be peaceful and well-organized. This package offered a perfect balance of relaxation and adventure."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=150&q=80" alt="A. R. Rahman">
+                        <div class="author-info">
+                            <h4>A. R. Rahman</h4>
+                            <span>Music Composer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"From booking to the last day of the trip, everything was handled perfectly. I didn’t have to worry about a thing — just enjoyed the journey."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1544005316-04ce1f7c1a69?auto=format&fit=crop&w=150&q=80" alt="Samantha">
+                        <div class="author-info">
+                            <h4>Samantha</h4>
+                            <span>Actress</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LuxTravel</h3>
+                    <p>Creating unforgettable luxury travel experiences since 2010.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@luxtravel.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Luxury Ave, NYC 10001</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Luxury Hotels</a></li>
+                        <li><a href="#">Private Jets</a></li>
+                        <li><a href="#">Yacht Charters</a></li>
+                        <li><a href="#">Concierge Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxTravel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+        }
+
+        // Enhanced smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    // Close mobile menu if open
+                    if (hamburger && navMenu) {
+                        hamburger.classList.remove('active');
+                        navMenu.classList.remove('active');
+                    }
+                    
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll progress indicator
+        const scrollProgress = document.querySelector('.scroll-progress');
+        
+        function updateScrollProgress() {
+            if (!scrollProgress) return;
+            const scrollTop = window.pageYOffset;
+            const docHeight = document.body.scrollHeight - window.innerHeight;
+            const scrollPercent = (docHeight > 0 ? (scrollTop / docHeight) * 100 : 0);
+            scrollProgress.style.width = scrollPercent + '%';
+        }
+
+        // Intersection Observer for section animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    
+                    // Animate section titles
+                    const sectionTitle = entry.target.querySelector('.section-title');
+                    if (sectionTitle) {
+                        setTimeout(() => {
+                            sectionTitle.classList.add('animate');
+                        }, 200);
+                    }
+                    
+                    // Animate grid items with stagger
+                    const gridItems = entry.target.querySelectorAll('.destination-card, .package-card, .testimonial-card, .footer-section');
+                    gridItems.forEach((item, index) => {
+                        setTimeout(() => {
+                            item.classList.add('animate');
+                        }, 300 + (index * 100));
+                    });
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections and footer
+        document.querySelectorAll('section, footer').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Make hero section visible immediately
+        const heroSection = document.querySelector('#home');
+        if (heroSection) {
+            heroSection.classList.add('visible');
+        }
+
+        // (removed duplicate scroll handler; using rAF-based one below)
+
+        // Initialize on load
+        window.addEventListener('load', () => {
+            updateScrollProgress();
+        });
+
+        // Smooth scroll enhancement for better performance
+        let ticking = false;
+        
+        function updateOnScroll() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            updateScrollProgress();
+            ticking = false;
+        }
+        
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                requestAnimationFrame(updateOnScroll);
+                ticking = true;
+            }
+        }, { passive: true });
+    </script>
+</body>
+</html>

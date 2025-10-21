@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxTravel - Packages</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="packages.css" />
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Explore LuxTravel's curated packages with detailed itineraries, inclusions, reviews, and easy booking.">
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-indicator"><div class="scroll-progress"></div></div>
+
+  <!-- Navigation (same as home.html) -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo"><a href="home.html" class="logo-link"><h2>LuxTravel</h2></a></div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="home.html" class="nav-link">Home</a></li>
+        <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+        <li><a href="packages.html" class="nav-link active" aria-current="page">Packages</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger" aria-controls="navMenu" aria-expanded="false"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero hero--video" id="home">
+    <div class="hero-media">
+      <video class="hero-video" preload="auto" autoplay muted playsinline loop
+             poster="https://images.pexels.com/videos/6073573/pexels-photo-6073573.jpeg?auto=compress&cs=tinysrgb&w=1440"
+             src="https://videos.pexels.com/video-files/6073573/6073573-hd_1920_1080_25fps.mp4"></video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-ctas">
+        <a href="#overview" class="cta-button">Explore Package</a>
+        <a href="#booking" class="cta-button" style="background:linear-gradient(135deg,#f59e0b,#d4af37)">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search Section -->
+  <section class="search-section">
+    <div class="container">
+      <div class="search-container">
+        <h2>Find Your Perfect Package</h2>
+        <div class="search-bar">
+          <div class="search-input-wrapper">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="searchInput" placeholder="Search destinations, activities, or package types..." />
+            <button type="button" class="search-btn" onclick="searchPackages()">
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+          <div class="search-filters">
+            <select id="categoryFilter">
+              <option value="all">All Categories</option>
+              <option value="beaches">Beaches</option>
+              <option value="mountains">Mountains</option>
+              <option value="cities">Cities</option>
+              <option value="historical">Historical & Cultural</option>
+              <option value="adventure">Adventure & Nature</option>
+              <option value="luxury">Luxury & Relaxation</option>
+              <option value="islands">Islands & Coastal</option>
+              <option value="wildlife">Wildlife & Safari</option>
+              <option value="lakes">Lakes & Rivers</option>
+              <option value="winter">Winter & Ski</option>
+            </select>
+            <select id="priceFilter">
+              <option value="all">All Prices</option>
+              <option value="budget">Under ₹1,00,000</option>
+              <option value="mid">₹1,00,000 - ₹3,00,000</option>
+              <option value="luxury">₹3,00,000+</option>
+            </select>
+            <select id="durationFilter">
+              <option value="all">Any Duration</option>
+              <option value="short">1-3 Days</option>
+              <option value="medium">4-7 Days</option>
+              <option value="long">8+ Days</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages Section -->
+  <main class="packages-main">
+    <div class="container">
+      <h2 class="section-title">Travel Packages</h2>
+      
+        <div class="packages-grid">
+          <!-- Beaches -->
+          <div class="package-card" data-category="beaches" data-price="208000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Tropical Paradise" />
+              <div class="package-overlay"><span class="package-category">Beaches</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Tropical Paradise Escape</h3>
+              <p class="package-description">Pristine beaches, crystal clear waters, and luxury resorts in the Maldives. Places: Maldives (Male, Hulhumale, Maafushi, Private Islands)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹2,08,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="beaches" data-price="65000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1593698054589-5c07d8d4de1d?q=80&w=800&auto=format&fit=crop" alt="Goa Beach" />
+              <div class="package-overlay"><span class="package-category">Beaches</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Goa Beach Getaway</h3>
+              <p class="package-description">Golden sands, vibrant nightlife, and Portuguese heritage charm. Places: North Goa (Baga, Calangute), South Goa (Palolem, Colva)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 5 Days</span><span class="price">From ₹65,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Mountains -->
+          <div class="package-card" data-category="mountains" data-price="149000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1464822759844-d150baec0494?q=80&w=800&auto=format&fit=crop" alt="Alpine Adventure" />
+              <div class="package-overlay"><span class="package-category">Mountains</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Alpine Adventure Trek</h3>
+              <p class="package-description">Breathtaking mountain views, hiking trails, and cozy mountain lodges. Places: Swiss Alps (Zermatt, Jungfrau, Interlaken)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 6 Days</span><span class="price">From ₹1,49,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="mountains" data-price="82000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1509644851169-2acc08aa25b4?q=80&w=800&auto=format&fit=crop" alt="Himalayan Escape" />
+              <div class="package-overlay"><span class="package-category">Mountains</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Himalayan Escape</h3>
+              <p class="package-description">Peaceful valleys, monasteries, and adventure in the Himalayas. Places: Leh, Nubra Valley, Pangong Lake</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹82,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Cities -->
+          <div class="package-card" data-category="cities" data-price="182000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=800&auto=format&fit=crop" alt="European Cities" />
+              <div class="package-overlay"><span class="package-category">Cities</span></div>
+            </div>
+            <div class="package-content">
+              <h3>European City Explorer</h3>
+              <p class="package-description">Discover iconic cities, museums, and cultural landmarks across Europe. Places: Paris, Rome, Amsterdam, Berlin</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 8 Days</span><span class="price">From ₹1,82,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="cities" data-price="98000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?q=80&w=800&auto=format&fit=crop" alt="Dubai City" />
+              <div class="package-overlay"><span class="package-category">Cities</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Dubai Luxury City Break</h3>
+              <p class="package-description">Futuristic skyscrapers, shopping, and desert adventures. Places: Dubai (Burj Khalifa, Palm Jumeirah, Desert Safari)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 5 Days</span><span class="price">From ₹98,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Historical & Cultural -->
+          <div class="package-card" data-category="historical" data-price="265000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73a0e?q=80&w=800&auto=format&fit=crop" alt="Ancient Wonders" />
+              <div class="package-overlay"><span class="package-category">Historical</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Ancient Wonders Journey</h3>
+              <p class="package-description">Explore ancient civilizations, historic sites, and cultural treasures. Places: Cairo (Pyramids), Luxor, Petra</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 12 Days</span><span class="price">From ₹2,65,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="historical" data-price="110000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=800&auto=format&fit=crop" alt="Rajasthan" />
+              <div class="package-overlay"><span class="package-category">Historical</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Royal Rajasthan Heritage Tour</h3>
+              <p class="package-description">Palaces, forts, desert landscapes, and rich traditions. Places: Jaipur, Jodhpur, Udaipur, Jaisalmer</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 9 Days</span><span class="price">From ₹1,10,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Adventure & Nature -->
+          <div class="package-card" data-category="adventure" data-price="232000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?q=80&w=800&auto=format&fit=crop" alt="Extreme Adventure" />
+              <div class="package-overlay"><span class="package-category">Adventure</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Extreme Adventure Package</h3>
+              <p class="package-description">Thrilling activities, nature exploration, and adrenaline-pumping experiences. Places: New Zealand (Queenstown, Rotorua, Milford Sound)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹2,32,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="adventure" data-price="95000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1542856391-010fb87dcfed?q=80&w=800&auto=format&fit=crop" alt="Andaman" />
+              <div class="package-overlay"><span class="package-category">Adventure</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Andaman Adventure Escape</h3>
+              <p class="package-description">Scuba diving, snorkeling, and island trekking experiences. Places: Port Blair, Havelock, Neil Island</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 6 Days</span><span class="price">From ₹95,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Luxury & Relaxation -->
+          <div class="package-card" data-category="luxury" data-price="372000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=800&auto=format&fit=crop" alt="Ultimate Luxury" />
+              <div class="package-overlay"><span class="package-category">Luxury</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Ultimate Luxury Retreat</h3>
+              <p class="package-description">Five-star accommodations, spa treatments, and exclusive experiences. Places: Maldives (Overwater Villas, Private Resorts)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 5 Days</span><span class="price">From ₹3,72,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="luxury" data-price="120000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" alt="Kerala Backwaters" />
+              <div class="package-overlay"><span class="package-category">Luxury</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Kerala Luxury Backwaters</h3>
+              <p class="package-description">Luxury houseboats, Ayurvedic spas, and tropical greenery. Places: Alleppey, Kumarakom, Munnar</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹1,20,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Islands & Coastal Escape -->
+          <div class="package-card" data-category="islands" data-price="248000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?q=80&w=800&auto=format&fit=crop" alt="Island Hopping" />
+              <div class="package-overlay"><span class="package-category">Islands</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Island Hopping Adventure</h3>
+              <p class="package-description">Explore multiple tropical islands with pristine beaches and coral reefs. Places: Thailand (Phuket, Phi Phi, Krabi)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 10 Days</span><span class="price">From ₹2,48,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="islands" data-price="105000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?q=80&w=800&auto=format&fit=crop" alt="Lakshadweep" />
+              <div class="package-overlay"><span class="package-category">Islands</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Lakshadweep Coastal Escape</h3>
+              <p class="package-description">Unspoiled coral reefs, lagoons, and island vibes. Places: Agatti, Bangaram, Kavaratti</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 6 Days</span><span class="price">From ₹1,05,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Wildlife & Safari -->
+          <div class="package-card" data-category="wildlife" data-price="290000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=800&auto=format&fit=crop" alt="African Safari" />
+              <div class="package-overlay"><span class="package-category">Wildlife</span></div>
+            </div>
+            <div class="package-content">
+              <h3>African Safari Experience</h3>
+              <p class="package-description">Wildlife encounters, game drives, and luxury safari lodges in Kenya. Places: Masai Mara, Amboseli, Lake Naivasha</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 9 Days</span><span class="price">From ₹2,90,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="wildlife" data-price="88000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=800&auto=format&fit=crop" alt="Kaziranga & Sundarbans" />
+              <div class="package-overlay"><span class="package-category">Wildlife</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Kaziranga & Sundarbans Safari</h3>
+              <p class="package-description">Rhinos, tigers, and exotic wildlife in natural reserves. Places: Kaziranga National Park, Sundarbans</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 6 Days</span><span class="price">From ₹88,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Lakes & Rivers -->
+          <div class="package-card" data-category="lakes" data-price="157000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=800&auto=format&fit=crop" alt="Serene Lakes" />
+              <div class="package-overlay"><span class="package-category">Lakes</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Serene Lakes & Rivers</h3>
+              <p class="package-description">Peaceful lake cruises, riverside lodges, and water activities. Places: Switzerland (Lake Geneva, Lake Lucerne, Rhine River)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 6 Days</span><span class="price">From ₹1,57,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="lakes" data-price="90000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1589308078057-918dc4b78d9e?q=80&w=800&auto=format&fit=crop" alt="Kashmir Lakes" />
+              <div class="package-overlay"><span class="package-category">Lakes</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Kashmir Lakes Escape</h3>
+              <p class="package-description">Shikara rides, snow-capped peaks, and alpine lakes. Places: Srinagar, Gulmarg, Pahalgam, Sonmarg</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹90,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Winter & Ski Resorts -->
+          <div class="package-card" data-category="winter" data-price="219000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1551524164-6cf2ac8ee5c4?q=80&w=800&auto=format&fit=crop" alt="Alpine Ski" />
+              <div class="package-overlay"><span class="package-category">Winter</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Alpine Ski Adventure</h3>
+              <p class="package-description">World-class ski resorts, snow activities, and cozy mountain chalets. Places: France (Chamonix, Val Thorens)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹2,19,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="winter" data-price="72000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop" alt="Himalayan Ski" />
+              <div class="package-overlay"><span class="package-category">Winter</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Himalayan Ski Retreat</h3>
+              <p class="package-description">Snow skiing, Himalayan landscapes, and winter charm. Places: Auli, Gulmarg</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 5 Days</span><span class="price">From ₹72,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+
+          <!-- Additional Premium Packages -->
+          <div class="package-card" data-category="islands" data-price="115000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1549693578-d683be217e58?q=80&w=800&auto=format&fit=crop" alt="Bali Romantic" />
+              <div class="package-overlay"><span class="package-category">Islands</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Bali Romantic Escape</h3>
+              <p class="package-description">Beaches, temples, and serene landscapes for couples. Places: Bali (Ubud, Kuta, Seminyak)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 6 Days</span><span class="price">From ₹1,15,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="cities" data-price="105000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=800&auto=format&fit=crop" alt="Singapore Family" />
+              <div class="package-overlay"><span class="package-category">Cities</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Singapore Family Fun</h3>
+              <p class="package-description">Theme parks, gardens, and futuristic attractions. Places: Singapore (Sentosa, Marina Bay, Universal Studios)</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 5 Days</span><span class="price">From ₹1,05,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="historical" data-price="112000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=800&auto=format&fit=crop" alt="Sri Lanka Heritage" />
+              <div class="package-overlay"><span class="package-category">Historical</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Sri Lanka Heritage & Beaches</h3>
+              <p class="package-description">Tea plantations, temples, and golden beaches. Places: Kandy, Nuwara Eliya, Bentota, Colombo</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹1,12,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="wildlife" data-price="210000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?q=80&w=800&auto=format&fit=crop" alt="South Africa Explorer" />
+              <div class="package-overlay"><span class="package-category">Wildlife</span></div>
+            </div>
+            <div class="package-content">
+              <h3>South Africa Explorer</h3>
+              <p class="package-description">Cape Town, safaris, and scenic coastal drives. Places: Cape Town, Garden Route, Kruger National Park</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 8 Days</span><span class="price">From ₹2,10,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="cities" data-price="270000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?q=80&w=800&auto=format&fit=crop" alt="Japan Cultural" />
+              <div class="package-overlay"><span class="package-category">Cities</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Japan Cultural Discovery</h3>
+              <p class="package-description">Traditional temples, cherry blossoms, and modern cities. Places: Tokyo, Kyoto, Osaka, Nara</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 10 Days</span><span class="price">From ₹2,70,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="adventure" data-price="285000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=800&auto=format&fit=crop" alt="Australia Outback" />
+              <div class="package-overlay"><span class="package-category">Adventure</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Australia Outback Adventure</h3>
+              <p class="package-description">Red deserts, wildlife, and natural wonders. Places: Sydney, Uluru, Great Barrier Reef</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 9 Days</span><span class="price">From ₹2,85,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="mountains" data-price="82000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=800&auto=format&fit=crop" alt="Nepal Trek" />
+              <div class="package-overlay"><span class="package-category">Mountains</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Nepal Spiritual Trek</h3>
+              <p class="package-description">Mountain treks, monasteries, and cultural immersion. Places: Kathmandu, Pokhara, Annapurna Base Camp</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹82,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="historical" data-price="118000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1526481280698-8fcc13fd7953?q=80&w=800&auto=format&fit=crop" alt="Vietnam Heritage" />
+              <div class="package-overlay"><span class="package-category">Historical</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Vietnam Heritage Journey</h3>
+              <p class="package-description">Cultural sites, river cruises, and stunning bays. Places: Hanoi, Halong Bay, Hoi An, Ho Chi Minh City</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 8 Days</span><span class="price">From ₹1,18,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="cities" data-price="102000" data-duration="medium">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad75?q=80&w=800&auto=format&fit=crop" alt="Thailand Exotic" />
+              <div class="package-overlay"><span class="package-category">Cities</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Thailand Exotic Escape</h3>
+              <p class="package-description">Nightlife, beaches, temples, and street food delights. Places: Bangkok, Chiang Mai, Phuket, Krabi</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 7 Days</span><span class="price">From ₹1,02,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+          <div class="package-card" data-category="historical" data-price="165000" data-duration="long">
+            <div class="package-image">
+              <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=800&auto=format&fit=crop" alt="Turkey Wonders" />
+              <div class="package-overlay"><span class="package-category">Historical</span></div>
+            </div>
+            <div class="package-content">
+              <h3>Turkey Wonders Tour</h3>
+              <p class="package-description">Ancient ruins, hot air balloons, and cultural treasures. Places: Istanbul, Cappadocia, Pamukkale, Antalya</p>
+              <div class="package-details"><span class="duration"><i class="fas fa-clock"></i> 9 Days</span><span class="price">From ₹1,65,000</span></div>
+              <div class="package-actions"><button class="btn btn-primary">Book Now</button></div>
+            </div>
+          </div>
+        </div> <!-- end .packages-grid -->
+      </div>
+      
+      <!-- No Results Message -->
+      <div class="no-results" id="noResults" style="display: none;">
+        <i class="fas fa-search"></i>
+        <h3>No packages found</h3>
+        <p>Try adjusting your search criteria or browse all packages</p>
+        <button class="btn btn-outline" onclick="clearFilters()">Clear Filters</button>
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Footer (same structure as home.html) -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>LuxTravel</h3>
+          <p>Creating unforgettable luxury travel experiences since 2010.</p>
+          <div class="social-icons">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <div class="contact-item"><i class="fas fa-phone"></i><span>+1 (555) 123-4567</span></div>
+          <div class="contact-item"><i class="fas fa-envelope"></i><span>info@luxtravel.com</span></div>
+          <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>123 Luxury Ave, NYC 10001</span></div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">Luxury Hotels</a></li>
+            <li><a href="#">Private Jets</a></li>
+            <li><a href="#">Yacht Charters</a></li>
+            <li><a href="#">Concierge Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> LuxTravel. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle (reuse logic from home.html)
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+    if (hamburger && navMenu) {
+      hamburger.addEventListener('click', () => {
+        const isOpen = hamburger.classList.toggle('active');
+        navMenu.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    }
+
+    // Smooth scrolling for on-page anchors
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href && href.length > 1) {
+          const target = document.querySelector(href);
+          if (target) {
+            e.preventDefault();
+            if (hamburger && navMenu) {
+              hamburger.classList.remove('active');
+              navMenu.classList.remove('active');
+            }
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
+    });
+
+    // Scroll progress indicator (same class names as home.css)
+    const scrollProgress = document.querySelector('.scroll-progress');
+    function updateScrollProgress() {
+      if (!scrollProgress) return;
+      const scrollTop = window.pageYOffset;
+      const docHeight = document.body.scrollHeight - window.innerHeight;
+      const scrollPercent = (docHeight > 0 ? (scrollTop / docHeight) * 100 : 0);
+      scrollProgress.style.width = scrollPercent + '%';
+    }
+    window.addEventListener('load', updateScrollProgress);
+    let ticking = false;
+    function updateOnScroll() {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 100) navbar.classList.add('scrolled'); else navbar.classList.remove('scrolled');
+      updateScrollProgress();
+      ticking = false;
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking) { requestAnimationFrame(updateOnScroll); ticking = true; }
+    }, { passive: true });
+
+    // Intersection Observer for section animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          const sectionTitle = entry.target.querySelector('.section-title');
+          if (sectionTitle) setTimeout(() => sectionTitle.classList.add('animate'), 200);
+          const gridItems = entry.target.querySelectorAll('.package-card, .testimonial-card, .footer-section');
+          gridItems.forEach((item, index) => {
+            setTimeout(() => item.classList.add('animate'), 300 + (index * 100));
+          });
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('section, footer').forEach(section => observer.observe(section));
+    document.getElementById('home')?.classList.add('visible');
+
+    // Search and Filter Functionality
+    function searchPackages() {
+      const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+      const categoryFilter = document.getElementById('categoryFilter').value;
+      const priceFilter = document.getElementById('priceFilter').value;
+      const durationFilter = document.getElementById('durationFilter').value;
+      
+      const packages = document.querySelectorAll('.package-card');
+      let visibleCount = 0;
+      
+      packages.forEach(package => {
+        const category = package.dataset.category;
+        const price = parseInt(package.dataset.price);
+        const duration = package.dataset.duration;
+        const text = package.textContent.toLowerCase();
+        
+        let show = true;
+        
+        // Text search
+        if (searchTerm && !text.includes(searchTerm)) {
+          show = false;
+        }
+        
+        // Category filter
+        if (categoryFilter !== 'all' && category !== categoryFilter) {
+          show = false;
+        }
+        
+        // Price filter (INR)
+        if (priceFilter !== 'all') {
+          if (priceFilter === 'budget' && price >= 100000) show = false; // < ₹1,00,000
+          if (priceFilter === 'mid' && (price < 100000 || price > 300000)) show = false; // ₹1,00,000 - ₹3,00,000
+          if (priceFilter === 'luxury' && price <= 300000) show = false; // > ₹3,00,000
+        }
+        
+        // Duration filter
+        if (durationFilter !== 'all' && duration !== durationFilter) {
+          show = false;
+        }
+        
+        if (show) {
+          package.style.display = 'block';
+          visibleCount++;
+        } else {
+          package.style.display = 'none';
+        }
+      });
+      
+      // Show/hide no results message
+      const noResults = document.getElementById('noResults');
+      if (visibleCount === 0) {
+        noResults.style.display = 'block';
+      } else {
+        noResults.style.display = 'none';
+      }
+    }
+
+    function clearFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('categoryFilter').value = 'all';
+      document.getElementById('priceFilter').value = 'all';
+      document.getElementById('durationFilter').value = 'all';
+      searchPackages();
+    }
+
+    // Add event listeners for real-time filtering
+    document.getElementById('searchInput').addEventListener('input', searchPackages);
+    document.getElementById('categoryFilter').addEventListener('change', searchPackages);
+    document.getElementById('priceFilter').addEventListener('change', searchPackages);
+    document.getElementById('durationFilter').addEventListener('change', searchPackages);
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Hero simplified: single background video, no carousel
+    
+    // Inject "View Details" buttons and attach a common details panel per price band
+    function addViewDetailsButtons() {
+      const actions = document.querySelectorAll('.package-actions');
+
+      function bandFor(price) {
+        if (price >= 300000) return 'premium';
+        if (price >= 100000) return 'mid';
+        return 'budget';
+      }
+
+      function commonDetailsHTML(band) {
+        if (band === 'premium') {
+          return `
+            <div class="common-details">
+              <h4>Premium / Luxury Packages</h4>
+              <div class="sub">Price Range: ₹3,00,000+</div>
+              <ul>
+                <li>Duration: 5–10 days</li>
+                <li>Stay: 5-star resorts, overwater villas, private lodges, heritage palaces</li>
+                <li>Meals: Most meals included, gourmet dining, exclusive culinary experiences</li>
+                <li>Activities: Private spa, luxury safaris, yacht/heli trips, guided tours, diving</li>
+                <li>Transport: Premium flights, private transfers, optional private charters</li>
+                <li>Ideal for: Couples, honeymooners, luxury travelers seeking exclusivity</li>
+                <li>Highlights: Ultra-luxury stays, exclusive adventures, personal attention</li>
+              </ul>
+            </div>`;
+        }
+        if (band === 'mid') {
+          return `
+            <div class="common-details">
+              <h4>Mid-Range / Standard Packages</h4>
+              <div class="sub">Price Range: ₹1,00,000 – ₹2,99,999</div>
+              <ul>
+                <li>Duration: 6–10 days</li>
+                <li>Stay: 4-star hotels, boutique stays, premium resorts</li>
+                <li>Meals: Breakfast included; some lunch/dinner or culinary experiences</li>
+                <li>Activities: Adventure sports, guided city tours, cultural immersions</li>
+                <li>Transport: Flights, local transfers, optional private taxis/coaches</li>
+                <li>Ideal for: Families, couples, solo travelers wanting comfort + value</li>
+                <li>Highlights: Scenic spots, culture & history, adventure, comfy stays</li>
+              </ul>
+            </div>`;
+        }
+        // budget
+        return `
+          <div class="common-details">
+            <h4>Budget-Friendly / Value Packages</h4>
+            <div class="sub">Price Range: ₹50,000 – ₹99,999</div>
+            <ul>
+              <li>Duration: 5–7 days</li>
+              <li>Stay: Comfortable 3-star hotels, guesthouses, or lodges</li>
+              <li>Meals: Breakfast usually included; local dining experiences</li>
+              <li>Activities: Sightseeing, light adventure, cultural visits, beaches</li>
+              <li>Transport: Standard flights/trains, local transfers included</li>
+              <li>Ideal for: Solo travelers, couples, small groups on a budget</li>
+              <li>Highlights: Value adventures, treks, hill stations, local culture</li>
+            </ul>
+          </div>`;
+      }
+
+      actions.forEach(act => {
+        const bookBtn = act.querySelector('.btn-primary');
+        if (!bookBtn) return;
+
+        // Ensure a View Details button exists
+        let viewBtn = act.querySelector('.btn-outline');
+        if (!viewBtn) {
+          viewBtn = document.createElement('button');
+          viewBtn.className = 'btn btn-outline';
+          viewBtn.type = 'button';
+          viewBtn.textContent = 'View Details';
+          act.insertBefore(viewBtn, bookBtn);
+        }
+
+        // Ensure the common details block exists and matches the price band
+        const card = act.closest('.package-card');
+        if (!card) return;
+        const price = parseInt(card.dataset.price || '0', 10);
+        const currentBand = bandFor(price);
+        const contentWrapper = card.querySelector('.package-content');
+        if (contentWrapper) {
+          let details = contentWrapper.querySelector('.common-details');
+          const desiredHTML = commonDetailsHTML(currentBand);
+          if (!details) {
+            // Insert details block above the action buttons so it appears in view
+            const temp = document.createElement('div');
+            temp.innerHTML = desiredHTML;
+            const detailsEl = temp.firstElementChild;
+            contentWrapper.insertBefore(detailsEl, act);
+          } else if (details && details.outerHTML !== desiredHTML) {
+            // Replace existing content and keep it above actions
+            const nextSibling = details.nextElementSibling;
+            details.outerHTML = desiredHTML;
+            if (nextSibling && nextSibling.classList && nextSibling.classList.contains('package-actions')) {
+              // Already in correct place
+            } else {
+              const newDetails = contentWrapper.querySelector('.common-details');
+              contentWrapper.insertBefore(newDetails, act);
+            }
+          }
+        }
+
+        // Toggle behavior
+        viewBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const isExpanded = card.classList.toggle('expanded');
+          viewBtn.textContent = isExpanded ? 'Hide Details' : 'View Details';
+          viewBtn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
+          if (isExpanded) {
+            // Ensure the newly revealed panel is visible to the user
+            card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        });
+      });
+    }
+
+    // Run after DOM is ready (in case this script moves)
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', addViewDetailsButtons);
+    } else {
+      addViewDetailsButtons();
+    }
+  </script>
+</body>
+</html>

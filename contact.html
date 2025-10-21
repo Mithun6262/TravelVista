@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - LuxTravel</title>
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="scroll-indicator">
+        <div class="scroll-progress"></div>
+    </div>      
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="home.html" class="logo-link"><h2>LuxTravel</h2></a></div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="home.html" class="nav-link">Home</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="navMenu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="contact-hero">
+            <div class="container hero-inner">
+                <h1>Get in Touch</h1>
+                <p>Questions, bookings, or bespoke itineraries — we're here to help.</p>
+            </div>
+        </section>
+
+        
+
+        <section class="section section--location">
+            <h2 class="section-title">Our Location</h2>
+            <div class="map-container" aria-label="LuxTravel office location on map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3911.16477746462!2d76.96883207458425!3d11.016844292133155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba85c9a298cde23:0xf4e4e0a2c1094d02!2sCoimbatore,%20Tamil%20Nadu,%20India!5e0!3m2!1sen!2sin!4vXXXXX" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>LuxTravel</h3>
+              <p>Crafting extraordinary journeys with luxury, comfort, and style.</p>
+              <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+            <div class="footer-section">
+              <h3>Quick Links</h3>
+              <ul class="footer-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h3>Contact Info</h3>
+              <div class="contact-item"><i class="fas fa-phone"></i><span>+1 (555) 123-4567</span></div>
+              <div class="contact-item"><i class="fas fa-envelope"></i><span>info@luxtravel.com</span></div>
+              <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>123 Luxury Ave, NYC 10001</span></div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2025 LuxTravel. All rights reserved.</p>
+          </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle (accessible)
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', () => {
+                const isOpen = hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            });
+        }
+
+        // Form animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const formGroups = document.querySelectorAll('.form-group');
+            
+            formGroups.forEach(group => {
+                const input = group.querySelector('input, textarea, select');
+                const label = group.querySelector('label');
+                
+                // Check if input has value on page load
+                if (input.value.trim() !== '') {
+                    label.classList.add('active');
+                }
+                
+                // Add focus event
+                input.addEventListener('focus', () => {
+                    label.classList.add('active');
+                });
+                
+                // Add blur event
+                input.addEventListener('blur', () => {
+                    if (input.value.trim() === '') {
+                        label.classList.remove('active');
+                    }
+                });
+                
+                // For select elements
+                if (input.tagName === 'SELECT') {
+                    input.addEventListener('change', () => {
+                        if (input.value !== '') {
+                            label.classList.add('active');
+                        } else {
+                            label.classList.remove('active');
+                        }
+                    });
+                }
+            });
+            
+            // Form submission
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // Add your form submission logic here
+                    alert('Thank you for your message! We will get back to you soon.');
+                    this.reset();
+                    
+                    // Remove active class from all labels
+                    document.querySelectorAll('.form-group label').forEach(label => {
+                        label.classList.remove('active');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

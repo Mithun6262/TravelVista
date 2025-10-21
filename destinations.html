@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destinations | LuxTravel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="destinations.css" />
+</head>
+<body>
+    <div class="scroll-indicator">
+        <div class="scroll-progress"></div>
+    </div>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="home.html" class="logo-link"><h2>LuxTravel</h2></a></div>
+            <ul class="nav-menu">
+                <li><a class="nav-link" href="home.html">Home</a></li>
+                <li><a class="nav-link active" href="destinations.html">Destinations</a></li>
+                <li><a class="nav-link" href="packages.html">Packages</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero hero--video" id="top">
+        <video class="hero-media" autoplay muted loop playsinline>
+            <source src="https://videos.pexels.com/video-files/33429241/14227438_1920_1080_60fps.mp4" type="video/mp4" />
+        </video>
+        <div class="overlay"></div>
+        <div class="hero-content container">
+            <div class="tagline" aria-label="Rotating tagline">
+                <span class="tag tag-1">Beach Escapes</span>
+                <span class="dot">•</span>
+                <span class="tag tag-2">Mountain Adventures</span>
+                <span class="dot">•</span>
+                <span class="tag tag-3">Cultural Journeys</span>
+            </div>
+            <h1 class="hero-title">Adventure Awaits. Choose Your Destination.</h1>
+            <p class="hero-subtitle">Explore handpicked destinations for every traveler — from serene beaches to bustling cities, and everything in between.</p>
+            <div class="hero-actions">
+                <a href="packages.html" class="btn btn-accent"><i class="fa-solid fa-suitcase-rolling"></i> Explore Packages</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Explore by Category -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Explore by Category</h2>
+            <p class="section-desc">Find your perfect getaway from our wide range of destinations — whether you crave relaxation, adventure, or culture.</p>
+
+            <div class="categories-carousel">
+                <button class="cat-nav prev" aria-label="Previous">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="cat-track-wrapper">
+                    <div class="cat-track">
+                <!-- Beaches -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://media.istockphoto.com/id/1011176268/photo/beach.jpg?s=612x612&w=0&k=20&c=acIBH8AbzWILUUtv5is_CRetFO3XbgpFm1SYlIS96_o=" alt="Tropical beach"></div>
+                    <div class="card-body">
+                        <h3>Beaches</h3>
+                        <p class="tagline">Sun, Sand & Paradise</p>
+                    </div>
+                </article>
+
+                <!-- Mountains -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://images.unsplash.com/photo-1526239187794-f8c27c7872ee?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fE1vdW50YWluJTIwcGVha3xlbnwwfHwwfHx8MA%3D%3D" alt="Mountain peaks"></div>
+                    <div class="card-body">
+                        <h3>Mountains</h3>
+                        <p class="tagline">Peaks & Adventures</p>
+                    </div>
+                </article>
+
+                <!-- Cities -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://images.unsplash.com/photo-1641171611229-cc7e6ceec968?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjA3fHxDaXR5JTIwc2t5bGluZXxlbnwwfHwwfHx8MA%3D%3D" alt="City skyline"></div>
+                    <div class="card-body">
+                        <h3>Cities</h3>
+                        <p class="tagline">Urban Exploration</p>
+                    </div>
+                </article>
+
+                <!-- Historical & Cultural -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://images.unsplash.com/photo-1554322662-abedea4ed292?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8QW5jaWVudCUyMGFyY2hpdGVjdHVyZXxlbnwwfHwwfHx8MA%3D%3D" alt="Ancient architecture"></div>
+                    <div class="card-body">
+                        <h3>Historical & Cultural</h3>
+                        <p class="tagline">Heritage & Traditions</p>
+                    </div>
+                </article>
+
+                <!-- Adventure & Nature -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://media.istockphoto.com/id/636215274/photo/people-with-backpacks-and-trekking-sticks-traveling-in-mountains.webp?a=1&b=1&s=612x612&w=0&k=20&c=0zh5I1WT2SKeKZ4MZ64iXLY32o2dVjA9eA_cA-1r9Iw=" alt="Adventure hiking"></div>
+                    <div class="card-body">
+                        <h3>Adventure & Nature</h3>
+                        <p class="tagline">Thrills & Wilderness</p>
+                    </div>
+                </article>
+
+                <!-- Luxury & Relaxation -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://media.istockphoto.com/id/2167389167/photo/maldives-beach-villa-bungalow-with-pool-at-luxury-island-resort-at-night-time-dusk-sunset.jpg?s=612x612&w=0&k=20&c=k9HJO9GvUo4Gg58Q8e-qGUxyV44aLzByyfsoOk1Kwec=" alt="Luxury resort"></div>
+                    <div class="card-body">
+                        <h3>Luxury & Relaxation</h3>
+                        <p class="tagline">Premium Comfort</p>
+                    </div>
+                </article>
+
+                <!-- Islands & Coastal Escapes -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://images.unsplash.com/photo-1672841828482-45faa4c70e50?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8VHJvcGljYWwlMjBpc2xhbmR8ZW58MHx8MHx8fDA%3D" alt="Tropical island"></div>
+                    <div class="card-body">
+                        <h3>Islands & Coastal Escapes</h3>
+                        <p class="tagline">Island Paradise</p>
+                    </div>
+                </article>
+
+                <!-- Wildlife & Safari -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8U2FmYXJpfGVufDB8fDB8fHww" alt="Safari wildlife"></div>
+                    <div class="card-body">
+                        <h3>Wildlife & Safari</h3>
+                        <p class="tagline">Wild Encounters</p>
+                    </div>
+                </article>
+
+                <!-- Lakes & Rivers -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://images.unsplash.com/photo-1603979649806-5299879db16b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TW91bnRhaW4lMjBsYWtlfGVufDB8fDB8fHww" alt="Mountain lake"></div>
+                    <div class="card-body">
+                        <h3>Lakes & Rivers</h3>
+                        <p class="tagline">Waterfront Serenity</p>
+                    </div>
+                </article>
+
+                <!-- Winter & Ski Resorts -->
+                <article class="category-card">
+                    <div class="card-media"><img src="https://images.unsplash.com/photo-1550503736-c1a2c9033c03?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8U2tpJTIwcmVzb3J0fGVufDB8fDB8fHww" alt="Ski resort"></div>
+                    <div class="card-body">
+                        <h3>Winter & Ski Resorts</h3>
+                        <p class="tagline">Snow & Slopes</p>
+                    </div>
+                </article>
+                <button class="cat-nav next" aria-label="Next">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations (Carousel) -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Destinations</h2>
+            <p class="section-desc">These popular destinations are favorites among our travelers — find your inspiration here.</p>
+
+            <div class="carousel" id="featured-carousel">
+                <button class="nav prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="track">
+                    <!-- Paris, France -->
+                    <article class="slide">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8UGFyaXMlMkMlMjBGcmFuY2V8ZW58MHx8MHx8fDA%3D" alt="Paris, France">
+                        <div class="slide-info">
+                            <h3>Paris, France</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Apr–Jun, Sep–Oct</li>
+                                <li><i class="fa-solid fa-city"></i> Eiffel Tower, romantic cityscape</li>
+                                <li><i class="fa-regular fa-clock"></i> 4–6 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Bali, Indonesia -->
+                    <article class="slide">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8QmFsaSUyQyUyMEluZG9uZXNpYXxlbnwwfHwwfHx8MA%3D%3D" alt="Bali, Indonesia">
+                        <div class="slide-info">
+                            <h3>Bali, Indonesia</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Apr–Oct</li>
+                                <li><i class="fa-solid fa-umbrella-beach"></i> Beaches, temples, tropical vibes</li>
+                                <li><i class="fa-regular fa-clock"></i> 5–7 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Dubai, UAE -->
+                    <article class="slide">
+                        <img src="https://images.unsplash.com/photo-1607982552021-84a31011a760?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fER1YmFpJTJDJTIwVUFFfGVufDB8fDB8fHww" alt="Dubai, UAE">
+                        <div class="slide-info">
+                            <h3>Dubai, UAE</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Nov–Mar</li>
+                                <li><i class="fa-solid fa-building"></i> Luxury shopping, skyscrapers, desert safaris</li>
+                                <li><i class="fa-regular fa-clock"></i> 4–6 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Kyoto, Japan -->
+                    <article class="slide">
+                        <img src="https://images.unsplash.com/photo-1578529430547-080c982ce04e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fEt5b3RvJTJDJTIwSmFwYW58ZW58MHx8MHx8fDA%3D" alt="Kyoto, Japan">
+                        <div class="slide-info">
+                            <h3>Kyoto, Japan</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Mar–May, Oct–Nov</li>
+                                <li><i class="fa-solid fa-landmark"></i> Cherry blossoms, ancient temples</li>
+                                <li><i class="fa-regular fa-clock"></i> 3–5 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Santorini, Greece -->
+                    <article class="slide">
+                        <img src="https://images.unsplash.com/photo-1580502304784-8985b7eb7260?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8U2FudG9yaW5pJTJDJTIwR3JlZWNlfGVufDB8fDB8fHww" alt="Santorini, Greece">
+                        <div class="slide-info">
+                            <h3>Santorini, Greece</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Apr–Oct</li>
+                                <li><i class="fa-solid fa-water"></i> White-washed houses, blue domes</li>
+                                <li><i class="fa-regular fa-clock"></i> 3–5 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Machu Picchu, Peru -->
+                    <article class="slide">
+                        <img src="https://images.unsplash.com/photo-1509216242873-7786f446f465?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8TWFjaHUlMjBQaWNjaHUlMkMlMjBQZXJ1fGVufDB8fDB8fHww" alt="Machu Picchu, Peru">
+                        <div class="slide-info">
+                            <h3>Machu Picchu, Peru</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Apr–Oct</li>
+                                <li><i class="fa-solid fa-mountain"></i> Ancient Incan citadel</li>
+                                <li><i class="fa-regular fa-clock"></i> 4–6 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- New York City, USA -->
+                    <article class="slide">
+                        <img src="https://media.istockphoto.com/id/1167975236/photo/the-statue-of-liberty-over-the-scene-of-new-york-cityscape-river-side-which-location-is-lower.webp?a=1&b=1&s=612x612&w=0&k=20&c=YGjmE6DoiytqYUk9CcWXl8bDA3VWGXzxyDT1IB1NUqY=" alt="New York City, USA">
+                        <div class="slide-info">
+                            <h3>New York City, USA</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Apr–Jun, Sep–Nov</li>
+                                <li><i class="fa-solid fa-city"></i> Times Square, Statue of Liberty</li>
+                                <li><i class="fa-regular fa-clock"></i> 3–5 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Venice, Italy -->
+                    <article class="slide">
+                        <img src="https://media.istockphoto.com/id/911570904/photo/view-of-venices-grand-canal.jpg?s=612x612&w=0&k=20&c=khmYb0vFJCf_kWGO9EGExrnRXqPHCD1PGIwTldnoxFQ=" alt="Venice, Italy">
+                        <div class="slide-info">
+                            <h3>Venice, Italy</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Apr–Jun, Sep</li>
+                                <li><i class="fa-solid fa-water"></i> Gondolas, canals, romantic getaways</li>
+                                <li><i class="fa-regular fa-clock"></i> 3–5 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Cape Town, South Africa -->
+                    <article class="slide">
+                        <img src="https://images.unsplash.com/photo-1529528070131-eda9f3e90919?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Q2FwZSUyMFRvd24lMkMlMjBTb3V0aCUyMEFmcmljYXxlbnwwfHwwfHx8MA%3D%3D" alt="Cape Town, South Africa">
+                        <div class="slide-info">
+                            <h3>Cape Town, South Africa</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Oct–Apr</li>
+                                <li><i class="fa-solid fa-mountain-sun"></i> Table Mountain, coastal beauty</li>
+                                <li><i class="fa-regular fa-clock"></i> 4–6 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Sydney, Australia -->
+                    <article class="slide">
+                        <img src="https://images.unsplash.com/photo-1524820197278-540916411e20?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFN5ZG5leSUyQyUyMEF1c3RyYWxpYXxlbnwwfHwwfHx8MA%3D%3D" alt="Sydney, Australia">
+                        <div class="slide-info">
+                            <h3>Sydney, Australia</h3>
+                            <ul class="meta">
+                                <li><i class="fa-regular fa-calendar"></i> Best time: Sep–Nov, Mar–May</li>
+                                <li><i class="fa-solid fa-bridge-water"></i> Opera House, beaches, harbor views</li>
+                                <li><i class="fa-regular fa-clock"></i> 4–6 days</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn btn-outline btn-sm" href="#">View Details</a>
+                                <a class="btn btn-accent btn-sm" href="packages.html">Explore Packages</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <button class="nav next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engagement CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2 class="section-title">Plan Your Dream Trip Today</h2>
+            <p class="section-desc">Let us create a travel experience tailored just for you — stress-free and unforgettable.</p>
+            <a href="home.html#contact" class="btn btn-accent"><i class="fa-regular fa-paper-plane"></i> Contact Us for Custom Packages</a>
+        </div>
+    </section>
+
+    <!-- Footer (light version referencing home) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-section">
+                    <h3>LuxTravel</h3>
+                    <p>Creating unforgettable luxury travel experiences since 2010.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="home.html#home">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="home.html#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@luxtravel.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Ave, NYC 10001</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxTravel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-progress"></div>
+
+    <!-- Category Places Modal -->
+    <div class="places-modal" id="places-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="places-modal__backdrop" data-close-modal></div>
+        <div class="places-modal__dialog" role="document">
+            <button class="places-modal__close" aria-label="Close" title="Close" data-close-modal>
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="places-modal__title">Category</h3>
+            <ul class="places-modal__list"></ul>
+            <div class="places-modal__actions">
+                <a class="btn btn-accent" href="packages.html"><i class="fa-solid fa-suitcase-rolling"></i> View Packages</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+        }
+
+        // Simple Intersection Observer animations
+        const observer = new IntersectionObserver((entries)=>{
+            entries.forEach(entry=>{
+                if(entry.isIntersecting){
+                    entry.target.classList.add('visible');
+                    const items = entry.target.querySelectorAll('.category-card, .slide, .footer-section');
+                    items.forEach((el, i)=>{
+                        setTimeout(()=> el.classList.add('animate'), 150 + i*120);
+                    });
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('section, header, footer').forEach(el=>observer.observe(el));
+
+        // Carousel logic
+        const carousel = document.getElementById('featured-carousel');
+        if (carousel){
+            const track = carousel.querySelector('.track');
+            const slides = Array.from(track.children);
+            const prev = carousel.querySelector('.prev');
+            const next = carousel.querySelector('.next');
+            let index = 0;
+            function go(i){
+                index = (i + slides.length) % slides.length;
+                track.style.transform = `translateX(-${index * 100}%)`;
+            }
+            prev.addEventListener('click', ()=>go(index-1));
+            next.addEventListener('click', ()=>go(index+1));
+            let timer = setInterval(()=>go(index+1), 5000);
+            carousel.addEventListener('mouseenter', ()=> clearInterval(timer));
+            carousel.addEventListener('mouseleave', ()=> timer = setInterval(()=>go(index+1), 5000));
+            go(0);
+        }
+
+        // Scroll progress bar
+        const bar = document.querySelector('.scroll-progress');
+        function updateBar(){
+            const t = window.scrollY;
+            const d = document.body.scrollHeight - window.innerHeight;
+            bar.style.width = (d>0? (t/d*100):0) + '%';
+        }
+        window.addEventListener('scroll', updateBar);
+        window.addEventListener('load', updateBar);
+
+        // Categories horizontal carousel arrows
+        const catCarousel = document.querySelector('.categories .categories-carousel');
+        if (catCarousel){
+            const track = catCarousel.querySelector('.cat-track');
+            const prev = catCarousel.querySelector('.cat-nav.prev');
+            const next = catCarousel.querySelector('.cat-nav.next');
+            const cardWidth = () => catCarousel.querySelector('.category-card')?.getBoundingClientRect().width || 300;
+            function updateButtons(){
+                const maxScroll = track.scrollWidth - track.clientWidth - 1;
+                prev.toggleAttribute('disabled', track.scrollLeft <= 0);
+                next.toggleAttribute('disabled', track.scrollLeft >= maxScroll);
+            }
+            function scrollByCards(dir){
+                track.scrollBy({ left: dir * (cardWidth() + 16), behavior: 'smooth' });
+            }
+            prev.addEventListener('click', ()=> scrollByCards(-1));
+            next.addEventListener('click', ()=> scrollByCards(1));
+            track.addEventListener('scroll', updateButtons, { passive: true });
+            window.addEventListener('resize', updateButtons);
+            updateButtons();
+        }
+
+        // Category places modal logic
+        const CATEGORY_PLACES = {
+            'Beaches': [
+                'Maldives', 'Bali', 'Goa', 'Phuket', 'Seychelles', 'Bora Bora', 'Santorini', 'Maui', 'Fiji', 'Maldives Private Islands'
+            ],
+            'Mountains': [
+                'Swiss Alps', 'Himalayas', 'Rocky Mountains', 'Andes', 'Mount Fuji', 'Dolomites (Italy)', 'Atlas Mountains (Morocco)', 'Canadian Rockies', 'Mount Kilimanjaro', 'Carpathian Mountains'
+            ],
+            'Cities': [
+                'Paris', 'Tokyo', 'New York', 'London', 'Dubai', 'Rome', 'Barcelona', 'Singapore', 'Hong Kong', 'Amsterdam'
+            ],
+            'Historical & Cultural': [
+                'Rome', 'Machu Picchu', 'Jaipur', 'Cairo', 'Athens', 'Petra', 'Kyoto', 'Istanbul', 'Angkor Wat', 'Jerusalem'
+            ],
+            'Adventure & Nature': [
+                'Amazon Rainforest', 'Sahara Desert', 'Patagonia', 'New Zealand', 'Iceland', 'Costa Rica', 'Galapagos Islands', 'Banff National Park', 'Victoria Falls', 'Yosemite National Park'
+            ],
+            'Luxury & Relaxation': [
+                'Bora Bora', 'Santorini', 'Maldives Private Islands', 'Aspen', 'Dubai Luxury Resorts', 'Seychelles', 'Bali Luxury Villas', 'Mauritius', 'St. Barts', 'Mykonos'
+            ],
+            'Islands & Coastal Escapes': [
+                'Maldives', 'Bali', 'Seychelles', 'Bora Bora', 'Phuket', 'Fiji', 'Santorini', 'Crete', 'Maui', 'Hawaii Big Island'
+            ],
+            'Wildlife & Safari': [
+                'Serengeti National Park', 'Kruger National Park', 'Masai Mara', 'Chobe National Park', 'Ranthambore (India)', 'Galapagos Islands', 'Borneo Rainforest', 'Okavango Delta', 'Yellowstone National Park', 'Hwange National Park'
+            ],
+            'Lakes & Rivers': [
+                'Lake Como', 'Lake Tahoe', 'Lake Victoria', 'Lake Bled', 'Loch Ness', 'Lake Titicaca', 'Lake Baikal', 'Mekong River', 'Amazon River', 'Nile River'
+            ],
+            'Winter & Ski Resorts': [
+                'Aspen', 'Zermatt (Switzerland)', 'Chamonix (France)', 'Whistler (Canada)', 'St. Moritz (Switzerland)', 'Niseko (Japan)', 'Verbier (Switzerland)', 'Banff (Canada)', 'Cortina d’Ampezzo (Italy)', 'Jackson Hole (USA)'
+            ]
+        };
+
+        // Detailed info for Featured Destinations
+        const FEATURED_DETAILS = {
+            'Paris, France': {
+                bestTime: 'April to June, September to November',
+                attractions: ['Eiffel Tower', 'Louvre Museum', 'Notre-Dame Cathedral', 'Champs-Élysées'],
+                activities: ['Seine River cruise', 'café hopping', 'museum tours', 'shopping'],
+                specialties: ['Croissants', 'escargot', 'macarons', 'French wine'],
+                tips: ['Book Eiffel Tower tickets in advance', 'Use the metro for easy travel', 'Avoid peak midday crowds at tourist spots']
+            },
+            'Bali, Indonesia': {
+                bestTime: 'April to October (dry season)',
+                attractions: ['Uluwatu Temple', 'Tanah Lot', 'Tegallalang Rice Terraces', 'Ubud Monkey Forest'],
+                activities: ['Surfing', 'yoga retreats', 'scuba diving', 'cultural dances'],
+                specialties: ['Nasi goreng', 'satay', 'babi guling', 'tropical fruits'],
+                tips: ['Dress modestly at temples', 'Rent a scooter for flexible travel', 'Watch out for strong beach currents']
+            },
+            'Dubai, UAE': {
+                bestTime: 'November to March',
+                attractions: ['Burj Khalifa', 'Dubai Mall', 'Palm Jumeirah', 'Desert Safari'],
+                activities: ['Shopping festivals', 'dune bashing', 'luxury dining', 'skydiving over Palm Jumeirah'],
+                specialties: ['Shawarma', 'luqaimat', 'camel milk chocolate'],
+                tips: ['Dress modestly in public', 'Taxis are reliable', 'Weekends are Friday–Saturday in UAE']
+            },
+            'Kyoto, Japan': {
+                bestTime: 'March to May, October to November',
+                attractions: ['Fushimi Inari Shrine', 'Kinkaku-ji (Golden Pavilion)', 'Arashiyama Bamboo Grove'],
+                activities: ['Tea ceremonies', 'kimono rentals', 'cherry blossom viewing', 'temple hopping'],
+                specialties: ['Matcha desserts', 'kaiseki meals', 'yudofu (tofu hot pot)'],
+                tips: ['Carry cash', 'Be quiet and respectful at shrines', 'Public transport is efficient']
+            },
+            'Santorini, Greece': {
+                bestTime: 'April to June, September to October',
+                attractions: ['Oia village', 'Red Beach', 'Akrotiri archaeological site', 'Ammoudi Bay'],
+                activities: ['Sunset watching', 'wine tasting', 'sailing tours', 'cliffside dining'],
+                specialties: ['Fava beans', 'tomatokeftedes (tomato fritters)', 'Greek yogurt with honey'],
+                tips: ['Book hotels early', 'Bring comfortable walking shoes', 'Rent an ATV for island exploration']
+            },
+            'Machu Picchu, Peru': {
+                bestTime: 'April to October (dry season)',
+                attractions: ['Sun Gate', 'Inca Bridge', 'Sacred Plaza'],
+                activities: ['Hiking the Inca Trail', 'photography', 'exploring Cusco before or after'],
+                specialties: ['Ceviche', 'lomo saltado', 'quinoa soup'],
+                tips: ['Book entrance tickets months ahead', 'Bring layers for changing weather', 'Stay hydrated at high altitudes']
+            },
+            'New York City, USA': {
+                bestTime: 'April to June, September to November',
+                attractions: ['Times Square', 'Central Park', 'Statue of Liberty', 'Empire State Building'],
+                activities: ['Broadway shows', 'shopping on Fifth Avenue', 'museum visits', 'street food tasting'],
+                specialties: ['New York-style pizza', 'bagels', 'cheesecake'],
+                tips: ['Wear comfortable shoes', 'Use the subway', 'Avoid driving in Manhattan']
+            },
+            'Venice, Italy': {
+                bestTime: 'April to June, September to November',
+                attractions: ['Grand Canal', 'Rialto Bridge', 'St. Mark’s Basilica', 'Doge’s Palace'],
+                activities: ['Gondola rides', 'glass-blowing tours', 'exploring hidden alleyways'],
+                specialties: ['Cicchetti (Venetian tapas)', 'risotto', 'tiramisu'],
+                tips: ['Beware of acqua alta (high tide)', 'Carry cash for small vendors', 'Book gondola rides in advance']
+            },
+            'Cape Town, South Africa': {
+                bestTime: 'March to May, September to November',
+                attractions: ['Table Mountain', 'Cape Point', 'Boulders Beach (penguins)', 'Kirstenbosch Botanical Gardens'],
+                activities: ['Hiking', 'wine tasting', 'safari tours', 'surfing'],
+                specialties: ['Biltong', 'bobotie', 'Cape Malay curry'],
+                tips: ['Avoid isolated areas at night', 'Rent a car for flexibility', 'Weather can change quickly']
+            },
+            'Sydney, Australia': {
+                bestTime: 'September to November, March to May',
+                attractions: ['Sydney Opera House', 'Bondi Beach', 'Harbour Bridge', 'Taronga Zoo'],
+                activities: ['Surfing', 'ferry rides', 'coastal walks', 'attending events at the Opera House'],
+                specialties: ['Meat pies', 'lamingtons', 'barramundi fish'],
+                tips: ['Use an Opal card for public transport', 'Beaches have strong sun—use sunscreen', 'Swim between the flags']
+            }
+        };
+
+        function openDestinationDetails(name){
+            if (!modal || !modalTitle || !modalList) return;
+            const d = FEATURED_DETAILS[name];
+            if (!d) return;
+            modalTitle.textContent = `${name} — Details`;
+            modalList.innerHTML = `
+                <li class="detail-section">
+                    <h4 class="section-title"><i class="fa-regular fa-calendar"></i> Best Time to Visit</h4>
+                    <p class="section-text">${d.bestTime}</p>
+                </li>
+                <li class="detail-section">
+                    <h4 class="section-title"><i class="fa-solid fa-landmark"></i> Top Attractions</h4>
+                    <ul class="pill-list">${d.attractions.map(a=>`<li class=\"pill\">${a}</li>`).join('')}</ul>
+                </li>
+                <li class="detail-section">
+                    <h4 class="section-title"><i class="fa-solid fa-person-hiking"></i> Popular Activities</h4>
+                    <ul class="pill-list">${d.activities.map(a=>`<li class=\"pill\">${a}</li>`).join('')}</ul>
+                </li>
+                <li class="detail-section">
+                    <h4 class="section-title"><i class="fa-solid fa-utensils"></i> Local Specialties</h4>
+                    <ul class="pill-list">${d.specialties.map(a=>`<li class=\"pill\">${a}</li>`).join('')}</ul>
+                </li>
+                <li class="detail-section">
+                    <h4 class="section-title"><i class="fa-regular fa-lightbulb"></i> Travel Tips</h4>
+                    <ul class="bullet-list">${d.tips.map(a=>`<li>${a}</li>`).join('')}</ul>
+                </li>
+            `;
+            modal.setAttribute('aria-hidden','false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        const modal = document.getElementById('places-modal');
+        const modalTitle = modal?.querySelector('.places-modal__title');
+        const modalList = modal?.querySelector('.places-modal__list');
+
+        function openPlacesModal(category){
+            if (!modal || !modalTitle || !modalList) return;
+            const places = CATEGORY_PLACES[category] || [];
+            modalTitle.textContent = `${category} — Top Places`;
+            modalList.innerHTML = places.map(p => `<li><i class="fa-solid fa-location-dot"></i> ${p}</li>`).join('');
+            modal.setAttribute('aria-hidden','false');
+            document.body.style.overflow = 'hidden';
+        }
+        function closePlacesModal(){
+            if (!modal) return;
+            modal.setAttribute('aria-hidden','true');
+            document.body.style.overflow = '';
+        }
+        document.addEventListener('click', (e)=>{
+            const closeBtn = e.target.closest?.('[data-close-modal]');
+            if (closeBtn){ closePlacesModal(); }
+        });
+        document.addEventListener('keydown', (e)=>{
+            if (e.key === 'Escape') closePlacesModal();
+        });
+        // Bind category cards
+        document.querySelectorAll('.categories .category-card').forEach(card => {
+            const titleEl = card.querySelector('h3');
+            if (!titleEl) return;
+            // Open modal when clicking the image or title area, keep the existing View Packages button behavior
+            card.addEventListener('click', (evt)=>{
+                const isButton = evt.target.closest('a');
+                if (isButton) return; // allow existing CTA
+                openPlacesModal(titleEl.textContent.trim());
+            });
+            card.style.cursor = 'pointer';
+        });
+
+        // Bind Featured "View Details" buttons to open modal with details
+        document.addEventListener('click', (e)=>{
+            const btn = e.target.closest?.('#featured-carousel .slide .actions .btn-outline');
+            if (!btn) return;
+            e.preventDefault();
+            const slide = btn.closest('.slide');
+            const name = slide?.querySelector('h3')?.textContent?.trim();
+            if (name) openDestinationDetails(name);
+        });
+    </script>
+</body>
+</html>
